@@ -16,3 +16,7 @@ screenshot.png
 
 
 
+
+# never commit real environment files
+.env
+.env.local
